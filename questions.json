@@ -1,0 +1,51 @@
+{
+  "heading": "Notice Writing",
+  "topics": [
+    {
+      "heading": "Notice Writing",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "What does “astonishment” mean?",
+    "options": ["Great sadness", "Great surprise or amazement", "Great anger"],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Which sentence correctly uses the word “precision”?",
+    "options": [
+      "She danced with precision across the room.",
+      "He shouted with precision at his friend.",
+      "The dog barked with precision all night."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "What does “contemplated” mean?",
+    "options": ["Ran quickly", "Thought deeply about something", "Shouted loudly"],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Which word means “to look for a long time”?",
+    "options": ["Stair", "Wring", "Stare"],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "Which sentence uses “wring” correctly?",
+    "options": [
+      "She will wring the towel to remove the water.",
+      "He will wring the bell loudly.",
+      "They wring at the door."
+    ],
+    "answer": 0
+  }
+]
+
+
+
+    }
+  ]
+}
